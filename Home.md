@@ -12,3 +12,6 @@ ln -sf /usr/lib/openssl-1.0 lib
 ln -sf /usr/include/openssl-1.0 include
 ERLANG_OPENSSL_PATH=~/.openssl-1.0 asdf install erlang 19.3
 ```
+# Install Erlang 19.3 on Fedora 27
+
+Just install the package `compat-openssl10-devel` via dnf.
