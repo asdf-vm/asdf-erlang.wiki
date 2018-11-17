@@ -4,7 +4,7 @@ From @tuvistavie's comment on https://github.com/asdf-vm/asdf/issues/195, though
 
 ```
 asdf plugin-update erlang
-wget -O /tmp/link-openssl.sh https://gist.githubusercontent.com/tuvistavie/22554261f3e613703d76d882977290f1/raw/0f244ae93e980160492bd9fc9bc84797f16ac10a/archlinux-link-openssl1-0.sh
+wget -O /tmp/link-openssl.sh https://gist.githubusercontent.com/danhper/22554261f3e613703d76d882977290f1/raw/0f244ae93e980160492bd9fc9bc84797f16ac10a/archlinux-link-openssl1-0.sh
 sudo bash /tmp/link-openssl.sh /usr/local/openssl-1.0
 ERLANG_OPENSSL_PATH="/usr/local/openssl-1.0" asdf install erlang 19.3
 ```
