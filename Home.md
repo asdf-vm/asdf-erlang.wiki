@@ -2,7 +2,7 @@ Welcome to the asdf-erlang wiki!
 
 # Install Erlang 21.3.8.17 on Arch Linux
 
-Arch Linux is a rolling release with recent gcc versions. Compiling earlier Erlang versions may require you to compile with an older vesion of gcc.
+Arch Linux is a rolling release with recent gcc versions. Compiling earlier Erlang versions may require you to compile with an earlier version of gcc.
 
 ```shell
 pacman -Sy gcc9
