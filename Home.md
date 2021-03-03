@@ -9,6 +9,21 @@ pacman -Sy gcc9
 CC=gcc-9 asdf install erlang 21.3.8.17
 ```
 
+# Install Erlang 22 on Arch Linux
+
+You might run into trouble installing Erlang with newer build tools, such as autoconf 2.70. You can avoid this by 
+- downgrading autoconf to 2.69, 
+- by using a newer version of OTP which takes care of this build issue.
+- using a patched kerl mentioned in this GitHub issue https://github.com/kerl/kerl/issues/359
+
+You'll see this message:
+
+```
+=== Running configure in /home/$USER/.asdf/plugins/erlang/kerl-home/builds/asdf_22.3.4.12/otp_src_22.3.4.12/make ===
+./configure --disable-option-checking --cache-file=/dev/null --srcdir="/home/$USER/.asdf/plugins/erlang/kerl-home/builds/asdf_22.3.4.12/otp_src_22.3.4.12/make"
+configure: error: cannot find required auxiliary files: install-sh config.guess config.sub
+```
+
 # Install Erlang 19.3 on Arch Linux
 
 Arch Linux ships with openssl 1.1, which is not compatible with Erlang 19.3 and fails during installation. In order to fix that:
