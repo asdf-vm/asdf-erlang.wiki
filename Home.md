@@ -1,14 +1,5 @@
 Welcome to the asdf-erlang wiki!
 
-# Install Erlang 21.3.8.17 on Arch Linux
-
-Arch Linux is a rolling release with recent gcc versions. Compiling earlier Erlang versions may require you to compile with an earlier version of gcc.
-
-```shell
-pacman -Sy gcc9
-CC=gcc-9 asdf install erlang 21.3.8.17
-```
-
 # Install Erlang 22 on Arch Linux
 
 You might run into trouble installing Erlang with newer build tools, such as autoconf 2.70. You can avoid this by 
@@ -22,6 +13,15 @@ You'll see this message:
 === Running configure in /home/$USER/.asdf/plugins/erlang/kerl-home/builds/asdf_22.3.4.12/otp_src_22.3.4.12/make ===
 ./configure --disable-option-checking --cache-file=/dev/null --srcdir="/home/$USER/.asdf/plugins/erlang/kerl-home/builds/asdf_22.3.4.12/otp_src_22.3.4.12/make"
 configure: error: cannot find required auxiliary files: install-sh config.guess config.sub
+```
+
+# Install Erlang 21.3.8.17 on Arch Linux
+
+Arch Linux is a rolling release with recent gcc versions. Compiling earlier Erlang versions may require you to compile with an earlier version of gcc.
+
+```shell
+pacman -Sy gcc9
+CC=gcc-9 asdf install erlang 21.3.8.17
 ```
 
 # Install Erlang 19.3 on Arch Linux
