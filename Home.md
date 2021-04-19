@@ -3,7 +3,7 @@ Welcome to the asdf-erlang wiki!
 # Install Erlang 22 on Arch Linux
 
 You might run into trouble installing Erlang with newer build tools, such as autoconf 2.70. You can avoid this by 
-- downgrading autoconf to 2.69, 
+- downgrading autoconf to 2.69. You can use [downgrade](https://aur.archlinux.org/packages/downgrade/) as a tool to help downgrade
 - by using a newer version of OTP which takes care of this build issue.
 - using a patched kerl mentioned in this GitHub issue https://github.com/kerl/kerl/issues/359
 
