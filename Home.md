@@ -1,5 +1,15 @@
 Welcome to the asdf-erlang wiki!
 
+# Include wxwidgets webview on Arch Linux
+
+You may get a warning that wxWidgets with webview was not included:
+
+```
+wxWidgets was not compiled with --enable-webview or wxWebView developer package is not installed, wxWebView will NOT be available
+```
+
+For Arch Linux, the way to include webview when installing wxWidgets is to install `wxgtk2-dev wxgtk3-dev wxgtk-common-dev webkit2gtk` (available in AUR). These libraries will be compiled and will detect that `webkit2gtk` is available, and therefore compile wxWidgets with webview support. You may not need both wxgtk2-dev and wxgtk3-dev versions; either may work (opposed to both).
+
 # Install Erlang 22 on Arch Linux
 
 You might run into trouble installing Erlang with newer build tools, such as autoconf 2.70. You can avoid this by 
